@@ -15,20 +15,25 @@ Education
 Experience
 ======
 **AI Research Intern**, Miraivant Advisory, Rockville, MD, Oct 2026 – Present
-* Conducting technical research on healthcare referral automation platforms to inform the design and development of PatientFlow AI, an AI-powered platform for streamlining patient referral workflows and decision support.
+* Build full-stack workflows for ShinroFlow, a skills-based blind-matching recruitment platform, using Base44 to implement user-facing features and application logic.
+* Conduct technical research on healthcare referral automation platforms to inform the design and development of PatientFlow AI, an AI-powered platform for streamlining patient referral workflows and decision support.
 
 **Math Tutor**, Johns Hopkins University, Baltimore, MD, Jan 2026 – Present
 * Tutored students in grades 3–7 in mathematics at Henderson-Hopkins, providing individualized guidance and adapting explanations to different learning levels and needs.
 
 **Research Intern**, Washington University in St. Louis, St. Louis, MO, Jun 2024 – Aug 2024
-* Led a first-author project developing an adaptive input sanitization framework for legacy medical systems using extended Berkeley Packet Filter (eBPF), enabling runtime deployment of kernel-level defenses without service downtime while achieving <19 ms patch loading time.
+* Led a first-author project developing an adaptive input sanitization framework for legacy medical systems using extended Berkeley Packet Filter (eBPF), enabling runtime deployment of kernel-level defenses without service downtime while achieving less than 19 ms patch loading time.
 * Developed an automated lighting-control system for the Open Platform for Cyber-Physical Systems (OPCPS) by implementing a custom network-based interface connecting software with physical lighting hardware.
 
 **Research Intern**, National Taiwan University, Taipei, Taiwan, Jan 2024 – Jun 2024
-* Collaborated with PhD students on gait-analysis research, evaluating monocular depth-estimation models and integrating open-source computer-vision pipelines to explore 3D depth recovery from 2D video.
+* Evaluated a lower-cost approach to gait analysis using 2D video as an alternative to specialized equipment; implemented a computer-vision pipeline to extract body keypoints and estimate 3D depth across video frames.
 
 Projects
 ======
+**SignCoach: Accessible ASL Learning & Feedback System**, Oct 2026
+* Designed an accessible ASL learning system using JavaScript and HTML/CSS to provide component-level feedback on handshape, movement, and orientation during independent sign practice.
+* Conducted usability testing to identify interaction barriers and iterate on the interface, achieving a mean System Usability Scale (SUS) score of 91.7/100.
+
 **Modeling Social Pressure in Multi-Agent LLM Environments**, May 2026
 * Built a Python-based multi-agent LLM simulation and evaluation framework using model APIs and prompt engineering to analyze cooperative behavior across 5 LLM families and 3 experimental conditions.
 

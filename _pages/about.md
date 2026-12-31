@@ -7,4 +7,4 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a Master’s student in Computer Science (MSE) at Johns Hopkins University with experience across AI/ML, software development, and interdisciplinary research. My research has spanned LLMs, cybersecurity, and bioinformatics, with recent work focused on LLM reliability and multi-agent systems. I am particularly interested in AI and HCI, and in building practical, user-centered technologies that address real-world needs.
+I am a Master’s student in Computer Science (MSE) at Johns Hopkins University with experience across AI/ML, software development, and interdisciplinary research. My research has spanned AI, cybersecurity, and bioinformatics, with recent work focused on LLM reliability. I am particularly interested in AI and HCI, and in building practical, user-centered technologies that address real-world needs.
